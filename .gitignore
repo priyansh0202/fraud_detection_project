@@ -19,10 +19,10 @@ venv/
 
 # IDE
 .vscode/
-.idea/
 
 # Testing
 .pytest_cache/
+.mypy_cache/
 .coverage
 htmlcov/
 
@@ -41,4 +41,7 @@ mlflow.db
 # Model cache (keep only if regenerated locally)
 *.tmp
 
+# OS
+.DS_Store
+Thumbs.db
 gitignore_additions.txt
