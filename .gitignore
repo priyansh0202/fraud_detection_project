@@ -1,2 +1,44 @@
 .env
 data 
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# MLflow
+notebooks/mlruns/
+mlflow.db
+
+# Model cache (keep only if regenerated locally)
+*.tmp
+
+gitignore_additions.txt
