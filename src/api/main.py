@@ -41,6 +41,25 @@ app = FastAPI(
 )
 
 
+tags_metadata = [
+    {
+        "name": "System",
+        "description": "System health and information endpoints",
+    },
+    {
+        "name": "Predictions",
+        "description": "Fraud prediction endpoints",
+    },
+]
+
+app = FastAPI(
+    title="Fraud Detection API",
+    description="Production Fraud Detection Service",
+    version="1.0.0",
+    openapi_tags=tags_metadata,
+)
+
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -120,7 +139,7 @@ async def global_exception_handler(
     ) 
 
 
-@app.get("/")
+@app.get("/", tags=["System"])
 async def root():
 
     return {
@@ -132,7 +151,8 @@ async def root():
 
 @app.get(
     "/health",
-    response_model=HealthResponse
+    response_model=HealthResponse,
+    tags=["System"]
 )
 async def health():
 
@@ -155,7 +175,8 @@ async def health():
 
 @app.get(
     "/model-info",
-    response_model=ModelInfoResponse
+    response_model=ModelInfoResponse,
+    tags=["System"]
 )
 async def model_info():
 
@@ -166,7 +187,8 @@ async def model_info():
 
 @app.post(
     "/predict",
-    response_model=PredictionResponse
+    response_model=PredictionResponse,
+    tags=["Predictions"]
 )
 async def predict(
     transaction: TransactionRequest,
@@ -203,7 +225,8 @@ async def predict(
 
 @app.post(
     "/predict-batch",
-    response_model=BatchPredictionResponse
+    response_model=BatchPredictionResponse,
+    tags=["Predictions"]
 )
 async def predict_batch(
     batch: BatchTransactionRequest

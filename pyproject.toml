@@ -28,7 +28,6 @@ dependencies = [
     "uvicorn[standard]>=0.49.0",
     "pydantic>=2.13.4",
     "requests>=2.34.2",
-    "typing>=3.10.0.0",
     "streamlit>=1.59.2",
 ]
 

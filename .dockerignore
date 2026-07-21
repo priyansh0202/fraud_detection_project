@@ -52,6 +52,8 @@ mlflow.db
 # Documentation
 README.md
 
+data/
+
 # Keep your model artifacts if the API needs them.
 # Do NOT ignore the Models/ directory unless your deployment
 # downloads the models separately.
