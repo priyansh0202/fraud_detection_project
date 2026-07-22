@@ -178,7 +178,7 @@ def add_prediction_to_history(transaction: dict, result: dict) -> None:
 # SIDEBAR
 # =========================================================
 
-default_api_url = os.getenv("FASTAPI_URL", "http://127.0.0.1:8000")
+default_api_url = os.getenv("FASTAPI_URL", "https://fraud-api-1052711872085.asia-south1.run.app")
 
 with st.sidebar:
     st.header("API Settings")

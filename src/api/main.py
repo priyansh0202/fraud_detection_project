@@ -44,11 +44,9 @@ app = FastAPI(
 tags_metadata = [
     {
         "name": "System",
-        "description": "System health and information endpoints",
     },
     {
         "name": "Predictions",
-        "description": "Fraud prediction endpoints",
     },
 ]
 
