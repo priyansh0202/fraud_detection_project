@@ -6,11 +6,11 @@ End-to-end fraud detection system built on the IEEE-CIS Fraud Detection dataset 
 
 ## Live Demo
 
-### API
+### Live API
 
 https://fraud-api-1052711872085.asia-south1.run.app
 
-## Live Dashboard
+### Live Dashboard
 
 https://fraud-dashboard-1052711872085.asia-south1.run.app
 
