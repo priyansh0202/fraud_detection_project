@@ -3,7 +3,7 @@ import time
 
 import requests
 
-BASE_URL = "https://fraud-api-1052711872085.asia-south1.run.app"
+BASE_URL = "https://fraud-api-1052711872085.asia-south1.run.app" 
 
 sample_transaction = {
     "TransactionAmt": 125.50,

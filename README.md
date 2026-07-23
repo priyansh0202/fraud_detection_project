@@ -62,5 +62,5 @@ $body = @{
 Invoke-RestMethod `
     -Uri "https://fraud-api-1052711872085.asia-south1.run.app/predict" `
     -Method POST `
-    -ContentType "application/json" `
+    -ContentType "application/json" ` 
     -Body $body

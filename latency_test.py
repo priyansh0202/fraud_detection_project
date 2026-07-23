@@ -9,7 +9,7 @@ payload = {
     "ProductCD": "W"
 }
 
-latencies = []
+latencies = [] 
 
 for i in range(10):
     start = time.time()

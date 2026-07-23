@@ -84,7 +84,7 @@ def display_shap_explanation(result: dict) -> None:
 
     if "feature" not in shap_df.columns:
         st.warning("SHAP response does not contain feature names.")
-        return
+        return 
 
     shap_column = None
 
